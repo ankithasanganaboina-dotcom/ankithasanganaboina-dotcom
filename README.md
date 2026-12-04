@@ -4,7 +4,7 @@
 
 💻 Interested in **Data Analytics, Machine Learning, and Data Science**.
 
-📊 I work with Python, SQL, Excel, and Power BI to explore data, identify patterns, and build analytical solutions.
+📊 I work with Python, SQL, Excel, and to explore data, identify patterns, and build analytical solutions.
 
 🤖 I have hands-on project experience in data analysis, machine learning, and deep learning.
 
